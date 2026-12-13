@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "creattie": { "type": "http", "url": "https://mcp.creattie.com/mcp" }
+  }
+}

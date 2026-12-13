@@ -1,0 +1,6 @@
+{
+  "name": "creattie",
+  "owner": { "name": "Creattie", "email": "hello@creattie.com" },
+  "metadata": { "description": "Creattie for coding agents" },
+  "plugins": [ { "name": "creattie", "source": "./", "description": "Creattie illustrations, icons, Lottie animations and animated icons for coding agents. Search the Creattie library in one style, get SVG and Lottie files with your own Creattie account, and lay designs out on Creattie boards. Bundles the official Creattie MCP server (sign in with your Creattie account, no API key)." } ]
+}
